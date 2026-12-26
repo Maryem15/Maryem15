@@ -23,4 +23,4 @@ Certifications
 
 Connect With Me
 
-- Linkedin https://www.linkedin.com/in/maryem-rakhshaan-s-846754436?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- Linkedin: https://www.linkedin.com/in/maryem-rakhshaan-s/
